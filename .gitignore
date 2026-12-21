@@ -1,0 +1,14 @@
+.env
+.env.*
+*.pem
+*.key
+secrets/
+**/secret*.yaml
+kubeconfig*
+*.kubeconfig
+.kube/
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/
