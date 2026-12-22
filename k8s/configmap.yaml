@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: devsecops-api-config
+  namespace: devsecops
+data:
+  APP_ENV: kind
+  APP_MESSAGE: hello from kind

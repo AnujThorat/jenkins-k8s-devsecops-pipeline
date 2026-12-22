@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: devsecops-api
+  namespace: devsecops
+spec:
+  selector:
+    app: devsecops-api
+  ports:
+    - port: 80
+      targetPort: 8000
