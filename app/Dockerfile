@@ -1,10 +1,10 @@
-FROM python:3.12.8-slim-bookworm AS builder
+FROM python:3.12.16-slim-bookworm AS builder
 ENV PIP_NO_CACHE_DIR=1 PIP_DISABLE_PIP_VERSION_CHECK=1
 WORKDIR /build
 COPY requirements.txt .
 RUN pip install --prefix=/install -r requirements.txt
 
-FROM python:3.12.8-slim-bookworm
+FROM python:3.12.16-slim-bookworm
 ARG APP_VERSION=dev
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 APP_VERSION=${APP_VERSION}
 # fixed uid/gid so the k8s securityContext can match it
