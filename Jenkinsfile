@@ -9,7 +9,7 @@ pipeline {
 
   environment {
     // set to your Docker Hub namespace
-    DOCKERHUB_USER = 'CHANGE_ME'
+    DOCKERHUB_USER = 'anujthorat777'
     APP_NAME       = 'devsecops-api'
     NAMESPACE      = 'devsecops'
     TRIVY_IMAGE    = 'aquasec/trivy:0.58.1'
